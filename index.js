@@ -29,3 +29,4 @@ module.exports = {
   Events: { ClientReady: 'ready', MessageCreate: 'messageCreate', InteractionCreate: 'interactionCreate', GuildMemberAdd: 'guildMemberAdd', GuildMemberRemove: 'guildMemberRemove', VoiceStateUpdate: 'voiceStateUpdate' },
   ActivityType: { Watching: 3 },
 };
+client.login(process.env.DISCORD_TOKEN);
