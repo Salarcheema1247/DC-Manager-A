@@ -1,9 +1,0 @@
-{
-  "name": "lost-gang-manager",
-  "version": "1.0.0",
-  "description": "Lost_Gang Manager (DC Manager AI) - Node.js version, Stage 1 (core)",
-  "main": "index.js",
-  "scripts": { "start": "node index.js", "test": "node test/run.js" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "discord.js": "^14.16.0" }
-}
