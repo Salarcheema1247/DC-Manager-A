@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.json.bak
+*.json.tmp
+bot.lock
+salar_data.json
+data/
